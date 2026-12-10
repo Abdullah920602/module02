@@ -1,0 +1,53 @@
+1. SPENDING BY CATEGORY
+| Category                | 3 months ago | 2 months ago | Last month |     Total |
+|-------------------------|--------------|--------------|------------|-----------|
+| Housing                 |     2,205.40 |     2,212.10 |   2,198.60 |  6,616.10 |
+| Food (groceries)        |       570.95 |       847.60 |     578.60 |  1,997.15 |
+| Leisure & dining out    |       232.00 |       342.90 |      72.00 |    646.90 |
+| Transport               |       164.40 |       208.80 |     164.40 |    537.60 |
+| Subscriptions & telecom |       165.97 |       165.97 |     198.96 |    530.90 |
+| Insurance               |       134.00 |       134.00 |     134.00 |    402.00 |
+| Children & school       |         0.00 |         0.00 |     197.60 |    197.60 |
+| Moving                  |         0.00 |         0.00 |      54.90 |     54.90 |
+| Health                  |        23.80 |         0.00 |      15.40 |     39.20 |
+| Total                   |     3,496.52 |     3,911.37 |   3,614.46 | 11,022.35 |
+
+Amounts in euros, spending only (salaries excluded: 2 x 3 salaries = 18,000.00 received over the 3 months).
+Categories: Housing = rent, parking, electricity. Subscriptions & telecom = StreamGalaxy, Babel Music, Galactic Prime, Sub-Etha Telecom, Zaphod Fitness Club.
+
+2. ANOMALIES
+| Date                                                         | Label                                                                        | Amount (€)    | Problem                                                                                                         |
+|--------------------------------------------------------------|------------------------------------------------------------------------------|---------------|-----------------------------------------------------------------------------------------------------------------|
+| 2 months ago, day 14                                         | CARD HYPERION SUPERMARKET                                                    | 132.40        | Double debit: the same amount charged twice on the same day (a second 132.40 line). Ask for a refund of 132.40. |
+| Every month, day 12 (3 months ago, 2 months ago, last month) | DD STREAMGALAXY                                                              | 12.99         | Two StreamGalaxy direct debits each month: a duplicate subscription (about 12.99 wasted per month).             |
+| Last month, day 12                                           | DD STREAMGALAXY                                                              | 15.99         | Price rise: one subscription went from 12.99 to 15.99 (+3.00 per month, +23%) with no warning.                  |
+| Every month, days 7 and 8                                    | DD VOGON INSURANCE HOME (42.00) and DD TOWEL INSURANCE HOME CONTENTS (38.00) | 42.00 / 38.00 | Two home insurances at the same time: possible double cover to check.                                           |
+| Last month, day 14                                           | DD GALACTIC PRIME MONTHLY SUBSCRIPTION                                       | 29.99         | New subscription that appeared last month: check that it was really chosen and is used.                         |
+
+3. SAVINGS
+| Saving                                                                             | Calculation              | Gain over a year (€) |
+|------------------------------------------------------------------------------------|--------------------------|----------------------|
+| Cancel the duplicate StreamGalaxy subscription                                     | 12.99 x 12               |               155.88 |
+| Cancel the Galactic Prime subscription (if not used)                               | 29.99 x 12               |               359.88 |
+| Cancel one of the two home insurances (Vogon Insurance Home, after checking cover) | 42.00 x 12               |               504.00 |
+| Total                                                                              | 155.88 + 359.88 + 504.00 |             1,019.76 |
+
+4. MONTHLY BUDGET ON MAGRATHEA
+| Item                                 | Monthly amount (€) | Comment                                                                                                          |
+|--------------------------------------|--------------------|------------------------------------------------------------------------------------------------------------------|
+| Rent                                 |           1,650.00 | New rent including charges (instead of 2,050.00 in Light City)                                                   |
+| Electricity                          |              95.37 | Average of the 3 months (95.40, 102.10, 88.60); charges are included in the rent, so this is a cautious estimate |
+| Groceries (supermarket + market)     |             665.72 | Average of the 3 months, includes the duplicate debit of 132.40 (kept as a prudent estimate)                     |
+| Fuel                                 |              83.20 | Average of the 3 months                                                                                          |
+| Insurance (home contents + spacecar) |              92.00 | 38.00 + 54.00; Vogon Insurance Home (42.00) removed as a duplicate                                               |
+| Telecom (broadband + plan X2)        |              85.00 | 35.00 + 50.00, unchanged                                                                                         |
+| StreamGalaxy (1 subscription)        |              15.99 | Duplicate removed, current price kept                                                                            |
+| Babel Music Family                   |               9.99 | Unchanged                                                                                                        |
+| Leisure & dining out                 |             114.30 | Average without the one-off Little Vogons Holiday Club (240.00) and water park (64.00)                           |
+| School supplies                      |              29.20 | Back-to-school purchase spread over 3 months; canteen not kept                                                   |
+| Health (pharmacy)                    |              13.07 | Average of the 3 months                                                                                          |
+| Total                                |           2,853.83 | Compare with 3,674.12 per month on average in Light City (11,022.35 / 3)                                         |
+
+Removed because they are linked to Light City: Light City Residence parking (60.00), Light City transport pass x2 (96.00), Zaphod Fitness Club Light City (45.00), Light City school canteen (110.00), Light City market (replaced by local shopping), the old rent (2,050.00) and the duplicate/unnecessary subscriptions listed above.
+Not included (one-off): Brico-Stellar moving boxes (54.90). Transport on Magrathea (new pass) and the children's new school costs are unknown and should be added once known.
+Monthly income in the statements: 6,000.00 (2,600.00 + 3,400.00), so about 3,146.17 per month would be left over.
